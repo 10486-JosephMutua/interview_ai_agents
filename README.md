@@ -1,4 +1,4 @@
-# ⚡ NexusInterview v2 — Adaptive AI Interview Agent
+# ⚡ NexusInterview — Adaptive AI Interview Agent
 
 > Candidates are evaluated against a **specific job description** — same benchmark for everyone.
 > Difficulty adapts live using **Elo ratings**. Recruiters get a deep **JD-aligned scorecard**.
