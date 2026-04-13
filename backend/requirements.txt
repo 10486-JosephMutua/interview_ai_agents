@@ -1,0 +1,11 @@
+flask==3.0.3
+flask-socketio==5.3.6
+flask-cors==4.0.1
+python-socketio==5.11.2
+eventlet==0.36.1
+langchain==0.2.16
+langchain-groq==0.1.9
+langchain-core==0.2.38
+langgraph==0.2.14
+python-dotenv==1.0.1
+pydantic==2.8.2

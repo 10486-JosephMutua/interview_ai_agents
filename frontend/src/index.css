@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Inter", sans-serif; background: #0a0f1e; color: #e2e8f0; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0d1428; }
+::-webkit-scrollbar-thumb { background: #1e2d4a; border-radius: 2px; }
+
+.glass { background: rgba(13,20,40,0.85); backdrop-filter: blur(12px); border: 1px solid #1e2d4a; }
+.nexus-glow { box-shadow: 0 0 24px #00d4ff18, 0 0 48px #00d4ff0a; }
+.code-font { font-family: "JetBrains Mono", monospace; }
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1e2d4a;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #00d4ff;
+}
